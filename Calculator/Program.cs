@@ -1,8 +1,8 @@
 ﻿//Allaine Jacob C. Angeles BSIT 3-3
 
 // Declaring variables
-int num1 = 0; 
-int num2 = 0;
+float num1 = 0; 
+float num2 = 0;
 
 // Displaying title
 Console.WriteLine("Simple C# Console Calculator\r");
